@@ -1,0 +1,5 @@
+{
+  "name": "Intellect Pro Math Master",
+  "description": "A multiplication table testing platform for Intellect Pro School. Features student login, timed quizzes, admin dashboard for configuration, and result analytics.",
+  "requestFramePermissions": []
+}
